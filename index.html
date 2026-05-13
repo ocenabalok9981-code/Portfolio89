@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes, shrink-to-fit=no">
+    <title>সুয়েজ খাল ও খেদিভ ইসমাইল | আধুনিক মিশর</title>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Cinzel+Decorative:wght@400;700;900&family=Noto+Serif+Bengali:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --deep-blue: #0a2a3a;
+            --teal: #1a6b7a;
+            --gold: #d4a843;
+            --gold-light: #f0d68a;
+            --sand: #e8d5b0;
+            --cream: #fdf5e6;
+            --rust: #8b4513;
+            --night: #0a141c;
+            --card-bg: rgba(10, 30, 42, 0.75);
+            --border-gold: 1px solid rgba(212, 168, 67, 0.4);
+            --radius: 20px;
+            --shadow: 0 12px 35px rgba(0, 0, 0, 0.5);
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            overflow-x: hidden;
+            width: 100%;
+            max-width: 100vw;
+        }
+
+        body {
+            font-family: 'Hind Siliguri', 'Noto Serif Bengali', sans-serif;
+            background: #0a141c;
+            color: #e8e0d0;
+            overflow-x: hidden;
+            width: 100%;
+            max-width: 100vw;
+            position: relative;
+            scroll-behavior: smooth;
+            line-height: 1.75;
+            -webkit-text-size-adjust: 100%;
+        }
+
+        ::-webkit-scrollbar {
+            width: 5px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0a141c;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: var(--gold);
+            border-radius: 6px;
+        }
+
+        .pattern-bg {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 0;
+            opacity: 0.03;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100'%3E%3Cpath d='M10,50 L30,30 L50,10 L70,30 L90,50 L70,70 L50,90 L30,70 Z' fill='none' stroke='%23d4a843' stroke-width='0.5'/%3E%3C/svg%3E");
+            background-size: 100px 100px;
+        }
+
+        /* নেভিগেশন */
+        .nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            max-width: 100vw;
+            z-index: 1000;
+            background: rgba(10, 20, 28, 0.94);
+            backdrop-filter: blur(16px);
+            border-bottom: 2px solid rgba(212, 168, 67, 0.4);
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.5);
+        }
+        .nav-inner {
+            max-width: 1300px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 18px;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .nav-brand {
+            font-family: 'Cinzel Decorative', cursive;
+            font-size: 1.2rem;
+            font-weight: 900;
+            background: linear-gradient(135deg, #f0d68a, #d4a843);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            letter-spacing: 0.6px;
+            white-space: nowrap;
+        }
+        .nav-links {
+            display: flex;
+            gap: 5px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .nav-links a {
+            color: #c5bda0;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.78rem;
+            padding: 5px 10px;
+            border-radius: 20px;
+            transition: var(--transition);
+            border: 1px solid transparent;
+            font-family: 'Cinzel Decorative', cursive;
+            letter-spacing: 0.3px;
+            white-space: nowrap;
+        }
+        .nav-links a:hover,
+        .nav-links a.active {
+            border-color: var(--gold);
+            color: #f0d68a;
+            background: rgba(212, 168, 67, 0.08);
+            box-shadow: 0 0 10px rgba(212, 168, 67, 0.1);
+            transform: translateY(-1px);
+        }
+
+        /* সেকশন */
+        .section {
+            min-height: 100vh;
+            padding: 105px 15px 35px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+            width: 100%;
+            max-width: 100vw;
+            overflow-x: hidden;
+        }
+        .badge {
+            display: inline-block;
+            background: rgba(212, 168, 67, 0.1);
+            border: 1px solid rgba(212, 168, 67, 0.3);
+            border-radius: 50px;
+            padding: 4px 14px;
+            font-size: 0.7rem;
+            color: #f0d68a;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+            font-family: 'Cinzel Decorative', cursive;
+        }
+        .title {
+            font-family: 'Cinzel Decorative', cursive;
+            font-size: 2rem;
+            text-align: center;
+            margin-bottom: 8px;
+            background: linear-gradient(180deg, #f0d68a 0%, #d4a843 40%, #8b6914 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            filter: drop-shadow(0 0 8px rgba(212, 168, 67, 0.2));
+        }
+        .subtitle {
+            font-size: 1rem;
+            color: #a09578;
+            text-align: center;
+            max-width: 600px;
+            margin-bottom: 25px;
+            line-height: 1.8;
+            padding: 0 10px;
+        }
+
+        /* কার্ড */
+        .card {
+            background: var(--card-bg);
+            backdrop-filter: blur(14px);
+            border: var(--border-gold);
+            border-radius: var(--radius);
+            padding: 22px 18px;
+            margin: 10px 0;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            width: 100%;
+            max-width: 600px;
+        }
+        .card:hover {
+            border-color: rgba(212, 168, 67, 0.6);
+            transform: translateY(-3px);
+            box-shadow: 0 16px 35px rgba(0, 0, 0, 0.5);
+        }
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 14px;
+            width: 100%;
+            max-width: 1100px;
+            margin: 15px auto;
+            padding: 0 5px;
+        }
+        .card-grid .card {
+            max-width: 100%;
+            margin: 0;
+        }
+
+        /* ভিজুয়াল SVG কন্টেইনার */
+        .visual-container {
+            width: 100%;
+            max-width: 700px;
+            height: auto;
+            margin: 20px auto;
+            background: rgba(20, 35, 45, 0.6);
+            border-radius: var(--radius);
+            border: var(--border-gold);
+            padding: 15px;
+            text-align: center;
+        }
+        .visual-container svg {
+            width: 100%;
+            height: auto;
+            max-height: 300px;
+        }
+
+        /* বাটন */
+        .btn {
+            background: linear-gradient(135deg, #d4a843, #9a7018);
+            border: none;
+            padding: 11px 24px;
+            margin: 5px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: var(--transition);
+            color: #0a141c;
+            text-decoration: none;
+            display: inline-block;
+            font-family: 'Cinzel Decorative', cursive;
+            letter-spacing: 0.6px;
+            box-shadow: 0 5px 15px rgba(212, 168, 67, 0.2);
+        }
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 22px rgba(212, 168, 67, 0.3);
+        }
+        .btn-outline {
+            background: transparent;
+            border: 2px solid var(--gold);
+            color: #f0d68a;
+            box-shadow: none;
+        }
+
+        /* হিরো */
+        #home {
+            background: radial-gradient(ellipse at 50% 30%, #0a2a3a 0%, #0a141c 65%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+        .hero-icon {
+            font-size: 5rem;
+            animation: gentleFloat 3.5s ease-in-out infinite;
+            filter: drop-shadow(0 0 30px rgba(212, 168, 67, 0.5));
+        }
+        @keyframes gentleFloat {
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        /* টাইমলাইন */
+        .timeline-scroll {
+            display: flex;
+            overflow-x: auto;
+            padding: 20px 5px;
+            gap: 12px;
+            max-width: 1150px;
+            margin: 15px auto;
+            width: 100%;
+            scrollbar-width: thin;
+            scrollbar-color: var(--gold) transparent;
+            -webkit-overflow-scrolling: touch;
+        }
+        .tl-node {
+            min-width: 130px;
+            background: rgba(18, 32, 40, 0.8);
+            border: 1px solid rgba(212, 168, 67, 0.3);
+            border-radius: 14px;
+            padding: 15px 12px;
+            text-align: center;
+            flex-shrink: 0;
+            transition: var(--transition);
+        }
+        .tl-node:hover {
+            border-color: var(--gold);
+            transform: translateY(-4px);
+        }
+        .tl-year {
+            font-family: 'Cinzel Decorative', cursive;
+            font-size: 1.3rem;
+            color: #f0d68a;
+        }
+
+        /* মেমোরি প্যালেস */
+        .memory-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 12px;
+            width: 100%;
+            max-width: 1050px;
+            margin: 20px auto;
+            padding: 0 5px;
+        }
+        .mem-room {
+            background: linear-gradient(145deg, #1a3a4a, #0e2a32);
+            border: 2px solid #2a5a6a;
+            border-radius: 16px;
+            padding: 18px 10px;
+            text-align: center;
+            cursor: pointer;
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+        .mem-room::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at center, rgba(212, 168, 67, 0.05) 0%, transparent 70%);
+            opacity: 0;
+            transition: 0.4s;
+        }
+        .mem-room:hover::after {
+            opacity: 1;
+        }
+        .mem-room:hover {
+            border-color: var(--gold);
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5);
+        }
+        .mem-room-icon {
+            font-size: 2rem;
+            margin-bottom: 6px;
+        }
+        .mem-room h3 {
+            color: #f0d68a;
+            font-family: 'Cinzel Decorative', cursive;
+            font-size: 0.8rem;
+        }
+        .mem-room p {
+            font-size: 0.65rem;
+            color: #a09578;
+        }
+
+        /* টেবিল */
+        .info-table {
+            width: 100%;
+            max-width: 650px;
+            border-collapse: collapse;
+            margin: 20px auto;
+            font-size: 0.85rem;
+        }
+        .info-table th,
+        .info-table td {
+            border: 1px solid rgba(212, 168, 67, 0.3);
+            padding: 10px 12px;
+            text-align: center;
+        }
+        .info-table th {
+            background: rgba(212, 168, 67, 0.15);
+            font-family: 'Cinzel Decorative', cursive;
+            color: #f0d68a;
+        }
+        .info-table tr:hover td {
+            background: rgba(212, 168, 67, 0.04);
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px 15px;
+            background: #060e12;
+            border-top: 2px solid var(--gold);
+            color: #7a7060;
+            font-size: 0.8rem;
+            width: 100%;
+        }
+
+        @media (max-width: 600px) {
+            .title {
+                font-size: 1.5rem;
+            }
+            .hero-icon {
+                font-size: 3.2rem;
+            }
+            .nav-brand {
+                font-size: 1rem;
+            }
+            .nav-links a {
+                font-size: 0.65rem;
+                padding: 4px 7px;
+            }
+            .section {
+                padding: 95px 10px 25px;
+            }
+            .card {
+                padding: 15px 12px;
+            }
+            .tl-node {
+                min-width: 100px;
+                padding: 10px 7px;
+            }
+            .tl-year {
+                font-size: 1.1rem;
+            }
+            .memory-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 8px;
+            }
+            .mem-room {
+                padding: 12px 6px;
+            }
+            .mem-room-icon {
+                font-size: 1.6rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="pattern-bg"></div>
+
+    <!-- নেভিগেশন -->
+    <nav class="nav">
+        <div class="nav-inner">
+            <span class="nav-brand">🚢 সুয়েজ খাল</span>
+            <div class="nav-links">
+                <a href="#home" class="active">🏛️ সূচনা</a>
+                <a href="#canal">⚓ খালের গল্প</a>
+                <a href="#ismail">👑 ইসমাইল পাশা</a>
+                <a href="#modernization">🏗️ আধুনিকায়ন</a>
+                <a href="#memory">🧠 স্মৃতি</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- হিরো -->
+    <section class="section" id="home">
+        <div class="hero-icon">🚢</div>
+        <span class="badge">Suez Canal & Khedive Ismail</span>
+        <h1 class="title">সুয়েজ খাল ও খেদিভ ইসমাইল</h1>
+        <p class="subtitle">
+            ১৮৬৯ সালে উন্মুক্ত মানব ইতিহাসের এক বিস্ময়কর প্রকৌশল — সুয়েজ খাল।
+            আর যে শাসক মিশরকে ইউরোপের সমকক্ষ প্রমাণে জীবন উৎসর্গ করেছিলেন — খেদিভ ইসমাইল পাশা।
+        </p>
+        <div style="margin-top:15px; display:flex; flex-wrap:wrap; justify-content:center; gap:8px;">
+            <a href="#canal" class="btn">⚓ খালের কারণ</a>
+            <a href="#ismail" class="btn btn-outline">👑 ইসমাইল</a>
+            <a href="#modernization" class="btn btn-outline">🏗️ ইউরোপীয়করণ</a>
+            <a href="#memory" class="btn btn-outline">🧠 জাদুঘর</a>
+        </div>
+    </section>
+
+    <!-- সুয়েজ খাল কেন? -->
+    <section class="section" id="canal">
+        <span class="badge">Why Suez Canal?</span>
+        <h2 class="title">⚓ সুয়েজ খাল কেন খনন করা হয়েছিল?</h2>
+        <p class="subtitle">মানব ইতিহাসের অন্যতম শ্রেষ্ঠ প্রকৌশল — যা গোটা বিশ্বের বাণিজ্য মানচিত্র বদলে দিয়েছিল</p>
+
+        <div class="visual-container">
+            <svg viewBox="0 0 700 200" xmlns="http://www.w3.org/2000/svg">
+                <rect x="20" y="80" width="180" height="40" fill="#4a8c5c" rx="4"/>
+                <text x="110" y="105" fill="white" font-size="10" text-anchor="middle">ইউরোপ</text>
+                <rect x="500" y="80" width="180" height="40" fill="#8b6914" rx="4"/>
+                <text x="590" y="105" fill="white" font-size="10" text-anchor="middle">এশিয়া (ভারত/চীন)</text>
+                <path d="M200,100 Q350,20 500,100" fill="none" stroke="#d4a843" stroke-width="3" stroke-dasharray="6,3"/>
+                <text x="350" y="15" fill="#f0d68a" font-size="9" text-anchor="middle">সুয়েজ খাল — সংক্ষিপ্ত পথ</text>
+                <path d="M200,100 Q200,170 350,170 Q500,170 500,100" fill="none" stroke="#e74c3c" stroke-width="2" stroke-dasharray="4,4"/>
+                <text x="350" y="185" fill="#e74c3c" font-size="8" text-anchor="middle">আফ্রিকা ঘুরে দীর্ঘ পথ (৭,০০০+ কিমি বেশি)</text>
+                <circle cx="350" cy="100" r="5" fill="#f0d68a"/>
+                <rect x="280" y="140" width="140" height="30" fill="none" stroke="#d4a843" stroke-width="1" rx="8"/>
+                <text x="350" y="160" fill="#f0d68a" font-size="9" text-anchor="middle">সময় বাঁচে ১৫-২০ দিন</text>
+            </svg>
+        </div>
+
+        <div class="card-grid">
+            <div class="card">
+                <h3 style="color:#f0d68a;">🗺️ দূরত্ব কমানো</h3>
+                <p>পূর্বে ইউরোপ থেকে এশিয়ায় যেতে হতো পুরো আফ্রিকা ঘুরে — <strong>আশা অন্তরীপ</strong> (Cape of Good Hope) হয়ে। সুয়েজ খাল লোহিত সাগর ও ভূমধ্যসাগরকে যুক্ত করে দূরত্ব <strong>৭,০০০–১০,০০০ কিমি</strong> কমিয়ে দেয়।</p>
+            </div>
+            <div class="card">
+                <h3 style="color:#f0d68a;">⏱️ সময় ও খরচ সাশ্রয়</h3>
+                <p>দীর্ঘ পথে জ্বালানি খরচ হতো বিপুল। খাল চালু হলে যাত্রার সময় <strong>১৫-২০ দিন</strong> কমে যায় — বাণিজ্যে পরিবহন খরচ নাটকীয়ভাবে হ্রাস পায়।</p>
+            </div>
+            <div class="card">
+                <h3 style="color:#f0d68a;">🇬🇧 ব্রিটিশ সাম্রাজ্যবাদ</h3>
+                <p>ব্রিটেনের প্রধান উপনিবেশ ছিল ভারত। ভারতের সাথে দ্রুত যোগাযোগ, সৈন্য চলাচল ও মাল পরিবহনের জন্য এই জলপথ ছিল <strong>অপরিহার্য</strong>।</p>
+            </div>
+            <div class="card">
+                <h3 style="color:#f0d68a;">🌍 বাণিজ্যিক আধিপত্য</h3>
+                <p>ভূমধ্যসাগরীয় দেশগুলোর (ফ্রান্স, ইতালি) জন্য এশিয়ার বাজারের দ্বার উন্মোচন করে — আন্তর্জাতিক বাণিজ্যে নতুন দিগন্তের সূচনা হয়।</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ইসমাইল পাশা -->
+    <section class="section" id="ismail">
+        <span class="badge">Khedive Ismail (1863–1879)</span>
+        <h2 class="title">👑 খেদিভ ইসমাইল পাশা</h2>
+        <p class="subtitle">যে শাসক বলেছিলেন — "আমার দেশ আর আফ্রিকায় নেই, আমরা এখন ইউরোপের অংশ।"</p>
+
+        <div class="card" style="text-align:center;">
+            <span style="font-size:4rem;">👑</span>
+            <h3 style="color:#f0d68a;">ইউরোপীয়করণের নায়ক</h3>
+            <p>
+                ইসমাইল পাশা অত্যন্ত উচ্চাভিলাষী ছিলেন। তিনি <strong>কায়রো ও আলেকজান্দ্রিয়াকে প্যারিসের আদলে</strong> সাজাতে চেয়েছিলেন।
+                তার আমলেই মিশরে আধুনিক রেলপথ, টেলিগ্রাফ, অপেরা হাউস, জাদুঘর, জাতীয় গ্রন্থাগার ও ইউরোপীয় ধাঁচের বিচারব্যবস্থা চালু হয়।
+            </p>
+        </div>
+    </section>
+
+    <!-- আধুনিকায়ন -->
+    <section class="section" id="modernization">
+        <span class="badge">Modernization</span>
+        <h2 class="title">🏗️ ইসমাইলের ইউরোপীয়করণ</h2>
+        <div class="card-grid">
+            <div class="card">
+                <h3 style="color:#f0d68a;">🏛️ স্থাপত্য ও নগরায়ণ</h3>
+                <p>কায়রোতে বড় রাস্তা, আধুনিক ভবন, অপেরা হাউস ও পার্ক নির্মাণ। কায়রো হয়ে ওঠে <strong>"প্যারিস অফ দ্য ইস্ট"</strong>।</p>
+            </div>
+            <div class="card">
+                <h3 style="color:#f0d68a;">🚂 রেলপথ ও টেলিগ্রাফ</h3>
+                <p>মিশরে রেললাইনের জাল বিছানো হয় এবং টেলিগ্রাফ ব্যবস্থা আধুনিক করা হয় — পুরোপুরি ইউরোপীয় ধাঁচে।</p>
+            </div>
+            <div class="card">
+                <h3 style="color:#f0d68a;">🎓 শিক্ষা সংস্কার</h3>
+                <p>উচ্চশিক্ষার জন্য ছাত্রদের <strong>ফ্রান্সে</strong> পাঠানো হয়। প্রশাসনে ইউরোপীয় বিশেষজ্ঞ নিয়োগ। আধুনিক সংবাদপত্র ও প্রকাশনা শুরু।</p>
+            </div>
+            <div class="card">
+                <h3 style="color:#f0d68a;">⚔️ সেনাবাহিনী</h3>
+                <p>মার্কিন ও ইউরোপীয় অফিসারদের প্রশিক্ষক হিসেবে নিয়োগ। আধুনিক অস্ত্রশস্ত্রে সেনাবাহিনী সজ্জিত করা হয়।</p>
+            </div>
+            <div class="card">
+                <h3 style="color:#f0d68a;">🎭 সংস্কৃতি</h3>
+                <p>জাদুঘর, জাতীয় লাইব্রেরি প্রতিষ্ঠা। রাজদরবারে ইউরোপীয় ধ্রুপদী সংগীত ও শিল্পকলার চর্চা শুরু।</p>
+            </div>
+            <div class="card" style="border-color:#e74c3c;">
+                <h3 style="color:#e74c3c;">⚠️ পতনের কারণ</h3>
+                <p>অত্যধিক ব্যয়বহুল প্রকল্পের জন্য <strong>ইউরোপীয় ব্যাংক থেকে বিপুল ঋণ</strong> → মিশর দেউলিয়া → বিদেশি হস্তক্ষেপ → ইসমাইলের পতন ও ব্রিটিশ দখল।</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- টাইমলাইন -->
+    <section class="section" id="timeline">
+        <span class="badge">Timeline</span>
+        <h2 class="title">⏳ সময়রেখা</h2>
+        <div class="timeline-scroll">
+            <div class="tl-node"><div class="tl-year">১৮৫৪</div>সুয়েজ খালের পরিকল্পনা</div>
+            <div class="tl-node"><div class="tl-year">১৮৫৯</div>খনন কাজ শুরু</div>
+            <div class="tl-node"><div class="tl-year">১৮৬৩</div>ইসমাইল ক্ষমতায়</div>
+            <div class="tl-node"><div class="tl-year">১৮৬৯</div>খাল উন্মোচন</div>
+            <div class="tl-node"><div class="tl-year">১৮৭৫</div>ব্রিটেন শেয়ার ক্রয়</div>
+            <div class="tl-node" style="border-color:#e74c3c;"><div class="tl-year">১৮৭৯</div>ইসমাইলের পতন</div>
+            <div class="tl-node"><div class="tl-year">১৮৮২</div>ব্রিটিশ দখল</div>
+        </div>
+    </section>
+
+    <!-- টেবিল -->
+    <section class="section">
+        <span class="badge">Summary</span>
+        <h2 class="title">📋 একনজরে</h2>
+        <table class="info-table">
+            <tr><th>বিষয়</th><th>তথ্য</th></tr>
+            <tr><td>খাল খননের সময়</td><td>১৮৫৯–১৮৬৯</td></tr>
+            <tr><td>প্রধান সুবিধা</td><td>ইউরোপ-এশিয়া দূরত্ব ৭,০০০+ কিমি কম</td></tr>
+            <tr><td>ইসমাইলের শাসনকাল</td><td>১৮৬৩–১৮৭৯</td></tr>
+            <tr><td>ইসমাইলের ডাকনাম</td><td>প্যারিস অফ দ্য ইস্ট-এর নির্মাতা</td></tr>
+            <tr><td>প্রধান সংস্কার</td><td>রেল, টেলিগ্রাফ, অপেরা, জাদুঘর, আইন</td></tr>
+            <tr><td>পতনের কারণ</td><td>অতিরিক্ত ইউরোপীয় ঋণ</td></tr>
+        </table>
+    </section>
+
+    <!-- মেমোরি প্যালেস -->
+    <section class="section" id="memory">
+        <span class="badge">Memory Palace</span>
+        <h2 class="title">🧠 স্মৃতিপ্রাসাদ</h2>
+        <p class="subtitle">নিচের ঘরগুলোতে টাচ করলেই মূল তথ্য মনে থাকবে!</p>
+        <div class="memory-grid">
+            <div class="mem-room" onclick="alert('সুয়েজ খাল (১৮৬৯): লোহিত সাগর ও ভূমধ্যসাগরের সংযোগকারী। ইউরোপ থেকে এশিয়ার দূরত্ব ৭,০০০+ কিমি কমায়। সময় বাঁচে ১৫-২০ দিন।')">
+                <div class="mem-room-icon">⚓</div>
+                <h3>সুয়েজ খাল</h3>
+                <p>১৮৬৯</p>
+            </div>
+            <div class="mem-room" onclick="alert('ইসমাইল পাশা (১৮৬৩-১৮৭৯): উচ্চাভিলাষী খেদিভ। বলতেন — মিশর আর আফ্রিকায় নেই, আমরা ইউরোপের অংশ।')">
+                <div class="mem-room-icon">👑</div>
+                <h3>ইসমাইল পাশা</h3>
+                <p>ইউরোপীয়করণ</p>
+            </div>
+            <div class="mem-room" onclick="alert('কায়রোকে প্যারিসের আদলে গড়ে তোলেন — অপেরা হাউস, বড় রাস্তা, পার্ক। ডাকনাম: প্যারিস অফ দ্য ইস্ট।')">
+                <div class="mem-room-icon">🏛️</div>
+                <h3>প্যারিস অফ দ্য ইস্ট</h3>
+                <p>কায়রো</p>
+            </div>
+            <div class="mem-room" onclick="alert('রেলপথ, টেলিগ্রাফ, ফরাসি আইন ব্যবস্থা, ইউরোপীয় বিশেষজ্ঞ — সবই ইসমাইলের আমলে চালু হয়।')">
+                <div class="mem-room-icon">🚂</div>
+                <h3>আধুনিকায়ন</h3>
+                <p>রেল, টেলিগ্রাফ</p>
+            </div>
+            <div class="mem-room" onclick="alert('উচ্চাভিলাষী প্রকল্পের জন্য ইউরোপীয় ব্যাংক থেকে বিপুল ঋণ নেন ইসমাইল। শেষে মিশর দেউলিয়া — ব্রিটিশ দখলের পথ তৈরি।')">
+                <div class="mem-room-icon">💸</div>
+                <h3>অর্থনৈতিক সংকট</h3>
+                <p>ঋণ ও পতন</p>
+            </div>
+            <div class="mem-room" onclick="alert('ইসমাইলের পতনের পর ১৮৮২ সালে ব্রিটেন মিশর দখল করে। সুয়েজ খালের নিয়ন্ত্রণ ব্রিটিশ হাতে চলে যায়।')">
+                <div class="mem-room-icon">🇬🇧</div>
+                <h3>ব্রিটিশ দখল</h3>
+                <p>১৮৮২</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>🚢 সুয়েজ খাল ও খেদিভ ইসমাইল পাশা | আধুনিক মিশরের ইতিহাস © ২০২৬</p>
+        <p style="margin-top:4px;">একটি খাল — একটি স্বপ্ন — এক সাম্রাজ্যের পতন</p>
+    </footer>
+
+    <script>
+        // স্ক্রল স্পাই
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                document.querySelectorAll('.nav-links a').forEach(l => l.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+        window.addEventListener('scroll', () => {
+            const sections = document.querySelectorAll('.section');
+            const links = document.querySelectorAll('.nav-links a');
+            let current = '';
+            sections.forEach(sec => {
+                if (sec.getBoundingClientRect().top < 250) current = sec.id;
+            });
+            links.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + current) link.classList.add('active');
+            });
+        });
+
+        console.log('🚢 সুয়েজ খাল ও খেদিভ ইসমাইল — ওয়েবসাইট রেডি!');
+    </script>
+</body>
+</html>
